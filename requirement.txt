@@ -1,0 +1,13 @@
+# Analyse de Données et Manipulation
+pandas
+numpy
+
+# Visualisation des Données (EDA)
+matplotlib
+seaborn
+
+# Machine Learning (Modélisation)
+scikit-learn
+
+# Utilitaires 
+collab
