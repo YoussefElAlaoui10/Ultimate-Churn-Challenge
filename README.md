@@ -23,7 +23,7 @@ Ce projet est développé en Python et utilise les bibliothèques standards de l
 | :--- | :--- | :--- |
 | **Langage** | Python 3.x | Langage de programmation principal. |
 | **Analyse & Manipulation** | Pandas, NumPy | Chargement, nettoyage et transformation des données. |
-| **Modélisation** | Scikit-learn, XGBoost, LightGBM | Création, entraînement et évaluation des modèles. |
+| **Modélisation** | Scikit-learn | Création, entraînement et évaluation des modèles. |
 | **Visualisation** | Matplotlib, Seaborn | Exploration des données (EDA) et visualisation des résultats. |
 | **Environnement** | google collab | Exploration interactive et prototypage. |
 
